@@ -1,4 +1,4 @@
-# Clasificación de dibujos mediante aprendizaje automático
+# Clasificación de dibujos con modelos de aprendizaje supervisado
 
 **Trabajo Práctico 02 · Laboratorio de Datos**  
 Licenciatura en Ciencia de Datos · Facultad de Ciencias Exactas y Naturales  
